@@ -1,0 +1,37 @@
+h1, p{ color: blueviolet;
+
+}
+
+p a {
+    color: greenyellow;
+}
+
+body{
+    background-color: aqua;
+}
+
+.conteiner{
+    background-color: aquamarine;
+    margin: 50px;
+    height: 600px;
+    border-radius: 25px;
+    padding: 5px;
+}
+
+.texto{
+    margin: 20px;
+    text-align: center;
+}
+
+p {
+    text-align: start;
+}
+
+#aiai {
+    text-align: end;
+    font-size: 34px;
+}
+
+a {
+    text-decoration: wavy;
+}
